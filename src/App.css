@@ -1,0 +1,73 @@
+.appContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  perspective: 1200px;
+}
+
+.title {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow:
+    0 0 10px var(--neon-blue),
+    0 0 20px var(--neon-blue),
+    0 0 40px var(--neon-blue);
+  transform: rotateX(10deg);
+  letter-spacing: 4px;
+}
+
+.title span {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--neon-purple);
+  text-shadow: none;
+  position: relative;
+}
+
+.title span::before {
+  content: 'TODO';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--neon-purple);
+  filter: blur(4px);
+  z-index: -1;
+  opacity: 0.8;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  transform: translateZ(10px);
+}
+
+.filterBtn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: inherit;
+  font-size: 0.9rem;
+  backdrop-filter: blur(5px);
+}
+
+.filterBtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.filterBtn.active {
+  background: var(--neon-blue);
+  color: #0f172a;
+  border-color: var(--neon-blue);
+  box-shadow: 0 0 15px var(--neon-blue);
+  font-weight: bold;
+}
